@@ -1,0 +1,10 @@
+.env
+.venv/
+.mem0_course/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+dist/
